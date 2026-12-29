@@ -2,8 +2,10 @@
 
 Baixar a versão mais nova (o link é sempre o mesmo):
 
-- [Forja-Instalador.rar](https://github.com/crystianhasquel2017-ship-it/forja-atualizacoes/raw/main/Forja-Instalador.rar)
-- [Instalar-Forja.exe](https://github.com/crystianhasquel2017-ship-it/forja-atualizacoes/raw/main/Instalar-Forja.exe)
+- [Forja.rar](https://github.com/crystianhasquel2017-ship-it/forja-atualizacoes/raw/main/Forja.rar)
+- [Forja.exe](https://github.com/crystianhasquel2017-ship-it/forja-atualizacoes/raw/main/Forja.exe)
+
+O `Forja.exe` daqui é o instalador, o mesmo que vai dentro do RAR.
 
 O programa consulta os outros arquivos para se atualizar:
 
