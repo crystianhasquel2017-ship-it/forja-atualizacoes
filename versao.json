@@ -1,13 +1,13 @@
 {
- "versao": "2026.12.29",
+ "versao": "2026.12.29.2",
  "novidades": [
-  "Seleção de campeões com picks, bans e counters",
-  "Runas, plano da lane, histórico e metas"
+  "Botão de ajuda centralizado",
+  "Demonstração removida"
  ],
  "instalador": {
   "url": "Instalar-Forja.exe",
-  "sha256": "542284071de3add24977202389c80d5ac7f63623234db166b055bd60b9516435",
-  "tamanho": 28946804
+  "sha256": "d9a1435517a1599a3b6564bc7463bf66aecacf8a790439f717289f83b5908074",
+  "tamanho": 28926283
  },
  "dados": {
   "url": "dados.json",
