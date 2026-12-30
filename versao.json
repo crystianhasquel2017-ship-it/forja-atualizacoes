@@ -1,19 +1,19 @@
 {
- "versao": "2026.12.30",
+ "versao": "2026.12.30.2",
  "novidades": [
-  "Tela de espera volta assim que o feedback termina"
+  "ARAM sem dicas, itens de carta na build e meta só em ranqueadas"
  ],
  "instalador": {
   "url": "Forja.exe",
-  "sha256": "960b1fbf13a6f54d72b364f6dc6f378c93779bad5f74d6d14f87b057fb520c8b",
-  "tamanho": 28929290
+  "sha256": "d38aeb3532ab17bba1d3d190428309a8fb91244eacab7e373e89ab5dc0098382",
+  "tamanho": 28973121
  },
  "dados": {
   "url": "dados.json",
-  "sha256": "91622ee087e9e396769cc6041d69060c8ac7c14d67c351a0e2e472e8777525e6",
-  "tamanho": 1644775,
+  "sha256": "4fdb4dfc83e221eb6e28fbc21265b6a09ca55de9781cf1317af1030e7c9f5e2e",
+  "tamanho": 1649662,
   "patch": "16.24.1",
-  "revisao": 2026122901,
+  "revisao": 2026123001,
   "formato": 2
  }
 }
