@@ -1,12 +1,12 @@
 {
- "versao": "2026.12.30.2",
+ "versao": "2026.12.30.3",
  "novidades": [
-  "ARAM sem dicas, itens de carta na build e meta só em ranqueadas"
+  "Escolha o disco e a pasta na instalação"
  ],
  "instalador": {
   "url": "Forja.exe",
-  "sha256": "d38aeb3532ab17bba1d3d190428309a8fb91244eacab7e373e89ab5dc0098382",
-  "tamanho": 28973121
+  "sha256": "bc84bc76725c25e389031a1bcd93ffc405178ee84d2f6f706653d82e7726ca6a",
+  "tamanho": 28975977
  },
  "dados": {
   "url": "dados.json",
