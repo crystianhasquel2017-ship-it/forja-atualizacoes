@@ -1,13 +1,12 @@
 {
- "versao": "2026.12.29.2",
+ "versao": "2026.12.30",
  "novidades": [
-  "Botão de ajuda centralizado",
-  "Demonstração removida"
+  "Tela de espera volta assim que o feedback termina"
  ],
  "instalador": {
   "url": "Forja.exe",
-  "sha256": "d9a1435517a1599a3b6564bc7463bf66aecacf8a790439f717289f83b5908074",
-  "tamanho": 28926283
+  "sha256": "960b1fbf13a6f54d72b364f6dc6f378c93779bad5f74d6d14f87b057fb520c8b",
+  "tamanho": 28929290
  },
  "dados": {
   "url": "dados.json",
