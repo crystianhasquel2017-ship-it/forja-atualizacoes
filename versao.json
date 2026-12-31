@@ -1,12 +1,12 @@
 {
- "versao": "2026.12.30.3",
+ "versao": "2026.12.31",
  "novidades": [
-  "Escolha o disco e a pasta na instalação"
+  "Textos e espaços ajustados no PC e no celular"
  ],
  "instalador": {
   "url": "Forja.exe",
-  "sha256": "bc84bc76725c25e389031a1bcd93ffc405178ee84d2f6f706653d82e7726ca6a",
-  "tamanho": 28975977
+  "sha256": "22c71f23e7f58327f4e1307c68319763bd79ca22e2489b7a3792f50167a23134",
+  "tamanho": 28976256
  },
  "dados": {
   "url": "dados.json",
